@@ -1,0 +1,6 @@
+{
+  "name": "باشگاه آوا — پلتفرم تمرین و مربیگری",
+  "description": "پلتفرم یکپارچه مدیریت باشگاه ورزشی آوا: نوبت‌دهی آنلاین، چت و تبادل عکس پیشرفت با مربی، کتابخانه انیمیشن حرکات، یادآور تمدید و درگاه پرداخت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
